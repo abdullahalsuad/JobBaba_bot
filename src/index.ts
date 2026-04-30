@@ -3,7 +3,7 @@ import { initScheduler } from './scheduler.js';
 import http from 'http';
 
 // Simple server to keep the bot alive on Render Free Tier
-const server = http.createServer((req, res) => {
+const server = http.createServer((_req, res) => {
   res.writeHead(200, { 'Content-Type': 'text/plain' });
   res.end('Bot is running!\n');
 });
